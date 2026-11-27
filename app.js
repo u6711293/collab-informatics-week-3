@@ -39,7 +39,8 @@ function renderPatients() {
     //If the filter is stable, skip critical patients.
     //he return skips only the current patient in the forEach() loop.
 
-    if (filter !== "all" && filter !== status) {
+    const filterValue = filter.value
+    if (filterValue != "all" && filterValue != status) {
       return;
     }
 
