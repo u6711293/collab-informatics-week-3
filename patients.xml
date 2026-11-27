@@ -3,8 +3,15 @@
   <patient id="P-101" status="critical">
     <name>Amina Noor</name>
     <ward>Emergency</ward>
-    <condition>Fever and tachycardia</condition>
+    <condition>Fever &amp; tachycardia</condition>
     <observation code="HR" unit="bpm">118</observation>
+  </patient>
+
+  <patient id="P-102" status="stable">
+    <name>John Wick</name>
+    <ward>Surgery</ward>
+    <condition>Acute appendicitis</condition>
+    <observation code="HR" unit="bpm">120</observation>
   </patient>
 
   <!-- TODO 1: Add patient P-102 with status="stable". -->
