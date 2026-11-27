@@ -3,7 +3,7 @@
   <patient id="P-101" status="critical">
     <name>Amina Noor</name>
     <ward>Emergency</ward>
-    <condition>Fever & tachycardia</condition>
+    <condition>Fever &amp; tachycardia</condition>
     <observation code="HR" unit="bpm">118</observation>
   </patient>
 
